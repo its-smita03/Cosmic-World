@@ -1,0 +1,4 @@
+project_id = "my-cosmic-world"
+
+[functions.horizons]
+verify_jwt = false
